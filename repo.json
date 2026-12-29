@@ -1,0 +1,84 @@
+{
+  "name": "product-launch-skills",
+  "title": "Product Launch Skills",
+  "headline": "a product launch, from the launch plan, waitlist and go/no-go checklist to launch day and the post-launch review",
+  "description": "Product launch agent skills: launch plan, waitlist, launch day, review",
+  "intro": "Product Launch Skills is a free, open-source collection of 20 agent skills for planning, running and reviewing a product or feature launch. Each skill is a SKILL.md file that walks an agent through one launch job, such as a launch plan template, a waitlist page, a go/no-go checklist, a launch day runbook, launch emails, release notes or a post-launch retrospective, with checklists, templates and the traps to avoid. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For founders, product managers, product marketers and small teams who launch things without a dedicated launch department. You get a written plan with owners and dates, a waitlist that collects consent properly, copy for the page, emails, posts and press, a go/no-go checklist, an hour-by-hour runbook for the day, calm wording for when something breaks, and a review that turns one launch into a better next one. The agent drafts and checks; you approve every send, post and price change.",
+  "accent": "#5b2a86",
+  "category": "productivity",
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "product-launch",
+    "go-to-market",
+    "gtm",
+    "launch-plan",
+    "launch-checklist",
+    "waitlist",
+    "product-marketing",
+    "product-management",
+    "release-notes",
+    "changelog",
+    "press-kit",
+    "email-marketing",
+    "saas",
+    "startup",
+    "retrospective"
+  ],
+  "tryFirst": [
+    {
+      "problem": "We launch in six weeks and all we have is a product that is nearly ready. Where do we start?",
+      "skill": "launch-plan-builder"
+    },
+    {
+      "problem": "I want a coming soon page that collects emails before launch, and I want to do it legally.",
+      "skill": "waitlist-page-setup"
+    },
+    {
+      "problem": "Launch is in three days. How do I know if we are actually ready?",
+      "skill": "launch-readiness-review"
+    },
+    {
+      "problem": "What do we do, hour by hour, on launch day, and who does what?",
+      "skill": "launch-day-runbook"
+    },
+    {
+      "problem": "Our site went down in the middle of the launch. What do we tell people?",
+      "skill": "launch-day-incident-comms"
+    },
+    {
+      "problem": "It has been two weeks since launch. Did it work, and what should we change next time?",
+      "skill": "post-launch-review"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How far in advance should you plan a product launch?",
+      "a": "It depends on the size of the launch. A major new product often needs several weeks for message, assets, support training and testing, while a small feature can ship with release notes in days. The launch-tier-sizing skill helps decide how much work a release deserves."
+    },
+    {
+      "q": "What should be on a product launch checklist?",
+      "a": "At minimum: signup and payment tested end to end on production, help docs and saved replies for support, tracking tested, every link and price checked across page, emails and posts, a rollback or kill switch, and a named person who says go. The launch-readiness-review skill turns this into a go/no-go checklist with evidence for each line."
+    },
+    {
+      "q": "Do I need a waitlist before launching?",
+      "a": "No. A waitlist helps when you want to test demand, build an audience to tell on launch day, or let people in gradually. If you can launch to existing customers or channels you already have, you can skip it."
+    },
+    {
+      "q": "What is a go/no-go meeting for a launch?",
+      "a": "It is a short meeting a few days before launch where the team checks written criteria such as signup, payment, support and rollback, and a named decision maker says go or not yet. It exists so problems are found while there is still time to fix them."
+    },
+    {
+      "q": "How do you measure if a product launch was successful?",
+      "a": "Pick one primary metric tied to the launch goal, such as activated signups or paid conversions, set a baseline from your own history and a target range before launch, and add guardrails like error rate and support load. Compare day 1, day 7 and day 14 separately, because launch spikes fade."
+    },
+    {
+      "q": "Is it okay to ask people to upvote my launch on directory sites?",
+      "a": "Many directory and community sites forbid asking for votes or coordinating them, and may hide or remove listings that do. Read each site's current rules and invite people to look and give feedback only in the ways the rules allow."
+    }
+  ]
+}

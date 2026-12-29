@@ -1,0 +1,16 @@
+{
+  "name": "product-launch-skills",
+  "description": "A product launch, from the launch plan, waitlist and go/no-go checklist to launch day and the post-launch review. 20 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "product-launch-skills",
+      "source": "./",
+      "description": "A product launch, from the launch plan, waitlist and go/no-go checklist to launch day and the post-launch review. 20 skills.",
+      "category": "productivity"
+    }
+  ]
+}

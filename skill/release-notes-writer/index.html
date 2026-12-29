@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Release Notes and Changelog Writer: free agent skill | Product Launch Skills</title>
+<meta name="description" content="Turns a list of merged pull requests, tickets or commits into release notes and changelog entries that users understand, grouped by what changed for them,...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/product-launch-skills/skill/release-notes-writer/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Product Launch Skills">
+<meta property="og:title" content="Release Notes and Changelog Writer: free agent skill | Product Launch Skills">
+<meta property="og:description" content="Turns a list of merged pull requests, tickets or commits into release notes and changelog entries that users understand, grouped by what changed for them, with breaking changes and required actions...">
+<meta property="og:url" content="https://asimcreative.github.io/product-launch-skills/skill/release-notes-writer/">
+<meta property="og:image" content="https://asimcreative.github.io/product-launch-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Product Launch Skills: 20 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/product-launch-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235b2a86'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/product-launch-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Release Notes and Changelog Writer","name":"Release Notes and Changelog Writer","description":"Turns a list of merged pull requests, tickets or commits into release notes and changelog entries that users understand, grouped by what changed for them, with breaking changes and required actions first, semantic versioning checks, clear dates and links to docs. Use when someone asks \"write release notes\", \"changelog entry\", \"what's new post\", \"turn these commits into release notes\", \"release notes template\", \"announce this update to users\", or the changelog is a list of ticket numbers nobody reads.","url":"https://asimcreative.github.io/product-launch-skills/skill/release-notes-writer/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"release notes writer, product-launch, go-to-market, gtm, launch-plan, launch-checklist","isPartOf":{"@type":"CreativeWork","name":"Product Launch Skills","url":"https://asimcreative.github.io/product-launch-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/product-launch-skills/skill/release-notes-writer/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Product Launch Skills","item":"https://asimcreative.github.io/product-launch-skills/"},{"@type":"ListItem","position":2,"name":"Release Notes and Changelog Writer","item":"https://asimcreative.github.io/product-launch-skills/skill/release-notes-writer/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Product Launch Skills</a> / Release Notes and Changelog Writer</nav>
+<h1>Release Notes and Changelog Writer</h1>
+<p>Turns a list of merged pull requests, tickets or commits into release notes and changelog entries that users understand, grouped by what changed for them, with breaking changes and required actions first, semantic versioning checks, clear dates and links to docs. Use when someone asks &quot;write release notes&quot;, &quot;changelog entry&quot;, &quot;what's new post&quot;, &quot;turn these commits into release notes&quot;, &quot;release notes template&quot;, &quot;announce this update to users&quot;, or the changelog is a list of ticket numbers nobody reads.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/product-launch-skills/blob/main/skills/release-notes-writer/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 20 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>Release notes are the launch for every change too small for a launch. Users read them to answer one question: what is different for me, and do I need to do anything? This skill writes notes that answer that question from whatever raw input the team has. It drafts text. Publishing to the changelog, the app or an email is up to the user.</p>
+<h2 id="inputs">Inputs</h2>
+<ul><li>The list of changes: merged pull requests, tickets, commits, or a teammate's notes.</li><li>The version number or release name and the date.</li><li>Who reads these notes: end users, admins, developers using an API, or several of these.</li><li>Any change that removes, renames or breaks something, and any action users must take.</li><li>Links to updated docs.</li></ul>
+<p>If the input is commit messages only, ask the user or the engineers what each user-facing change does. Commit messages describe code, not outcomes, and guessing leads to wrong notes.</p>
+<h2 id="sort-before-writing">Sort before writing</h2>
+<p>Put each change into one bucket, and drop the rest:</p>
+<ol><li><strong>Action required.</strong> Breaking changes, removals, deprecations with dates, required upgrades, security fixes users must apply.</li><li><strong>New.</strong> Things users can do that they could not before.</li><li><strong>Improved.</strong> Existing things that work better, faster or more clearly.</li><li><strong>Fixed.</strong> Bugs users could have noticed.</li><li><strong>Internal.</strong> Refactors, test changes, dependency bumps with no user effect. Leave these out of user notes, or list them in a separate developer section if the audience wants it.</li></ol>
+<h2 id="writing-each-line">Writing each line</h2>
+<ul><li>Start with what the user can now do or what no longer goes wrong. &quot;You can now export invoices as CSV from the Reports page&quot; rather than &quot;Added CSV export endpoint&quot;.</li><li>Say where to find it.</li><li>For fixes, describe the symptom the user saw: &quot;Fixed: dates showed in the wrong time zone on shared reports.&quot;</li><li>Keep internal names out unless users see them in the interface.</li><li>Credit outside contributors if the project does that and they agree.</li></ul>
+<h2 id="breaking-changes">Breaking changes</h2>
+<p>Each one gets its own short block at the top:</p>
+<pre><code class="language-text">Action required: &lt;what changed&gt;
+Who is affected: &lt;plans, versions, setups&gt;
+What to do: &lt;steps&gt;
+By when: &lt;date, if there is one&gt;
+Why: &lt;one sentence&gt;
+More: &lt;link to migration guide&gt;</code></pre>
+<p>If a removal is announced in advance, keep the same block in each release until the date passes.</p>
+<p>For a security fix, say what users must do and which versions are affected, but leave out details that would help someone attack users who have not updated yet. Ask the security owner what may be said and when.</p>
+<h2 id="example">Example</h2>
+<p>Hypothetical input: &quot;PR 412 csv export&quot;, &quot;PR 415 fix tz bug in shared reports&quot;, &quot;PR 420 bump deps&quot;, &quot;PR 421 remove legacy API v1 (announced in March)&quot;.</p>
+<pre><code class="language-text">## 3.0.0, &lt;date&gt;
+
+Action required: API v1 has been removed
+Who is affected: integrations still calling /api/v1
+What to do: switch to /api/v2 using the migration guide
+More: &lt;link&gt;
+
+New
+- Export invoices as CSV from Reports &gt; Invoices &gt; Export.
+
+Fixed
+- Shared reports showed dates in the viewer's time zone instead of the report's time zone.</code></pre>
+<p>The dependency bump is left out because users see no change. The version is a major one because removing API v1 breaks existing integrations.</p>
+<h2 id="versions-and-dates">Versions and dates</h2>
+<ul><li>Use the project's version scheme consistently. If it follows semantic versioning, breaking changes belong in a major version, new features in a minor one and fixes in a patch; flag it if the proposed version number does not match the changes. Before 1.0.0, semantic versioning allows anything to change, so many projects bump the minor number for breaking changes; say which rule the project uses.</li><li>Write dates in an unambiguous form, such as 2026-03-14 or 14 March 2026, not 03/04/26.</li><li>Newest release at the top.</li></ul>
+<h2 id="where-notes-go">Where notes go</h2>
+<ul><li>The changelog page or file: every release, complete.</li><li>An in-app notice: only New and Action required items worth interrupting someone for.</li><li>A periodic email roundup: bundle several releases by theme.</li><li>Developer notes: the API and integration changes, with code examples if useful.</li></ul>
+<h2 id="check-before-handing-over">Check before handing over</h2>
+<p>Every line is something a user can notice. Action items are at the top with dates. Links work. Nothing is announced that is behind a flag not yet on for users. Then give the draft to the user for review and publishing.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/product-launch-skills --skill release-notes-writer</code></pre><p>Or copy the <code>skills/release-notes-writer</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#inputs">Inputs</a></li><li><a href="#sort-before-writing">Sort before writing</a></li><li><a href="#writing-each-line">Writing each line</a></li><li><a href="#breaking-changes">Breaking changes</a></li><li><a href="#example">Example</a></li><li><a href="#versions-and-dates">Versions and dates</a></li><li><a href="#where-notes-go">Where notes go</a></li><li><a href="#check-before-handing-over">Check before handing over</a></li></ul></div>
+<div class="box"><h2>More Product Launch Skills</h2><ul><li><a href="../directory-site-launch/">Launch on Product Directories and Launch Sites</a></li><li><a href="../first-week-feedback-triage/">Post-Launch Feedback Triage for the First Week</a></li><li><a href="../invite-wave-rollout/">Beta and Early Access Invite Rollout in Waves</a></li><li><a href="../launch-announcement-post/">Product Launch Announcement Blog Post</a></li><li><a href="../launch-day-incident-comms/">Launch Day Outage and Incident Communication</a></li><li><a href="../launch-day-runbook/">Launch Day Runbook and Hour-by-Hour Checklist</a></li><li><a href="../launch-email-to-customers/">Product Launch Email to Customers</a></li><li><a href="../launch-landing-page-copy/">Launch Landing Page Copy and Structure</a></li><li><a href="../launch-offer-terms/">Launch Discount, Founding Price and Lifetime Deal Terms</a></li><li><a href="../launch-plan-builder/">Product Launch Plan Template and Timeline</a></li><li><a href="../launch-positioning-brief/">Launch Positioning and Messaging Brief</a></li><li><a href="../launch-readiness-review/">Go/No-Go Launch Readiness Review Checklist</a></li><li><a href="../launch-social-posts/">Launch Social Media Posts and Launch Week Schedule</a></li><li><a href="../launch-success-metrics/">Launch Success Metrics, KPIs and Tracking Plan</a></li><li><a href="../launch-tier-sizing/">Launch Tiers: How Big Should This Release Be</a></li><li><a href="../post-launch-review/">Post-Launch Review and Launch Retrospective</a></li><li><a href="../press-kit-and-pitch/">Press Kit, Press Release and Media Pitch for a Launch</a></li><li><a href="../waitlist-email-sequence/">Waitlist Email Sequence Before Launch</a></li><li><a href="../waitlist-page-setup/">Waitlist Page and Pre-Launch Signup Setup</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

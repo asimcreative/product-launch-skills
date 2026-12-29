@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Go/No-Go Launch Readiness Review Checklist: free agent skill | Product Launch Skills</title>
+<meta name="description" content="Runs a go/no-go launch readiness review, checking product, payments, signup, support, docs, legal text, tracking, load, outside service limits, backups and...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/product-launch-skills/skill/launch-readiness-review/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Product Launch Skills">
+<meta property="og:title" content="Go/No-Go Launch Readiness Review Checklist: free agent skill | Product Launch Skills">
+<meta property="og:description" content="Runs a go/no-go launch readiness review, checking product, payments, signup, support, docs, legal text, tracking, load, outside service limits, backups and rollback against written pass or fail...">
+<meta property="og:url" content="https://asimcreative.github.io/product-launch-skills/skill/launch-readiness-review/">
+<meta property="og:image" content="https://asimcreative.github.io/product-launch-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Product Launch Skills: 20 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/product-launch-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%235b2a86'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/product-launch-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Go/No-Go Launch Readiness Review Checklist","name":"Go/No-Go Launch Readiness Review Checklist","description":"Runs a go/no-go launch readiness review, checking product, payments, signup, support, docs, legal text, tracking, load, outside service limits, backups and rollback against written pass or fail criteria, then records the decision, accepted risks and who owns each fix. Use when someone asks \"are we ready to launch\", \"go no go checklist\", \"pre-launch checklist\", \"launch readiness review\", \"what could go wrong on launch day\", \"release readiness\", or a launch is days away and nobody has checked the basics end to end.","url":"https://asimcreative.github.io/product-launch-skills/skill/launch-readiness-review/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"launch readiness review, product-launch, go-to-market, gtm, launch-plan, launch-checklist","isPartOf":{"@type":"CreativeWork","name":"Product Launch Skills","url":"https://asimcreative.github.io/product-launch-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/product-launch-skills/skill/launch-readiness-review/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Product Launch Skills","item":"https://asimcreative.github.io/product-launch-skills/"},{"@type":"ListItem","position":2,"name":"Go/No-Go Launch Readiness Review Checklist","item":"https://asimcreative.github.io/product-launch-skills/skill/launch-readiness-review/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Product Launch Skills</a> / Go/No-Go Launch Readiness Review Checklist</nav>
+<h1>Go/No-Go Launch Readiness Review Checklist</h1>
+<p>Runs a go/no-go launch readiness review, checking product, payments, signup, support, docs, legal text, tracking, load, outside service limits, backups and rollback against written pass or fail criteria, then records the decision, accepted risks and who owns each fix. Use when someone asks &quot;are we ready to launch&quot;, &quot;go no go checklist&quot;, &quot;pre-launch checklist&quot;, &quot;launch readiness review&quot;, &quot;what could go wrong on launch day&quot;, &quot;release readiness&quot;, or a launch is days away and nobody has checked the basics end to end.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/product-launch-skills/blob/main/skills/launch-readiness-review/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 20 skills</a></div>
+</div></header>
+<main class="wrap">
+<div class="layout">
+<article class="skill">
+<p>A go/no-go review is a meeting with a checklist and a decision at the end. It exists so the hard question gets asked while there is still time to act on the answer. This skill prepares the checklist, walks through it with the user, and writes up the decision. The decision belongs to the named decision maker, not the agent.</p>
+<h2 id="when-to-hold-it">When to hold it</h2>
+<p>Hold two reviews for a major launch: one about a week before (time to fix things) and one a day to three days before (final call). Smaller releases need one short review. Book them in the plan from the start.</p>
+<h2 id="who-should-be-there">Who should be there</h2>
+<p>The launch owner, the decision maker, and one person each for product or engineering, support, and marketing. If payments or legal text changed, the person who owns them. Keep it small enough to decide.</p>
+<h2 id="criteria-are-written-first">Criteria are written first</h2>
+<p>Before the review, agree what &quot;go&quot; means. A criterion is a statement that is true or false, with evidence. &quot;Checkout works&quot; is weak. &quot;A real card payment, a refund and a failed card were each tested on production on &lt;date&gt; by &lt;name&gt;&quot; is strong.</p>
+<h2 id="the-checklist">The checklist</h2>
+<p>Mark each line Pass, Fail or Accepted risk, with the evidence and the owner.</p>
+<p><strong>Product</strong></p>
+<ul><li>Every feature in the launch scope works on production, tested by someone who did not build it.</li><li>Critical paths tested on the main browsers and devices the audience uses.</li><li>Known bugs listed, each with a severity and a workaround if one exists.</li><li>Feature flags set correctly for the launch moment, and someone knows how to flip them.</li></ul>
+<p><strong>Signup and payment</strong></p>
+<ul><li>New account, password reset and email verification work, and the emails arrive (check the spam folder too).</li><li>A real purchase, a refund, a declined card and a plan change were tested.</li><li>Taxes, currencies and invoices look right for the main countries. Tax rules differ by country and change; the user should confirm setup with their accountant or tax adviser.</li><li>Coupons or launch offers apply correctly and expire when they should.</li></ul>
+<p><strong>Load and reliability</strong></p>
+<ul><li>Expected traffic estimated from list size and channels, with a margin.</li><li>The landing page and signup path tested under a load the team chose, or the hosting plan confirmed to handle it.</li><li>Monitoring and alerts on the key paths, with a named person receiving them.</li><li>Rollback or kill switch for the new feature, tested once.</li><li>Backups confirmed recent, and restorable because someone actually restored one recently.</li><li>Limits of outside services checked: the email provider's sending limits, API rate limits, SMS or verification quotas, and whether the payment provider should be told about an expected jump in volume so new payments are not held for review. Read each provider's current limits for the user's plan.</li></ul>
+<p><strong>Support and docs</strong></p>
+<ul><li>Help articles for the top questions are published or ready to publish.</li><li>Saved replies written for expected questions and known bugs.</li><li>Support schedule covers the launch day and the next few days in the audience's time zones.</li><li>A clear path for escalating a serious bug from support to engineering.</li></ul>
+<p><strong>Message and channels</strong></p>
+<ul><li>All copy approved by the decision maker. Prices, dates and claims match across page, emails and posts.</li><li>Every link checked, including campaign tags.</li><li>Scheduled sends set to the right time zone, still paused until the final go.</li></ul>
+<p><strong>Legal and trust</strong></p>
+<ul><li>Terms, privacy policy and refund policy updated for anything new and reviewed by whoever owns legal review.</li><li>Any customer quotes or logos have written permission.</li><li>Data handling for any new data collected has been reviewed.</li></ul>
+<p><strong>Measurement</strong></p>
+<ul><li>Tracking events tested and visible in the dashboard.</li><li>Baseline numbers recorded.</li></ul>
+<h2 id="making-the-call">Making the call</h2>
+<ul><li>Any Fail on signup, payment, data safety or security is a no-go unless the decision maker explicitly accepts it in writing with a reason.</li><li>Other Fails can become Accepted risks with an owner and a fix date.</li><li>If the answer is no-go, set the next review date and decide what to tell anyone expecting the launch. A short honest delay notice beats a broken launch.</li></ul>
+<h2 id="write-up">Write-up</h2>
+<pre><code class="language-text">Launch: &lt;name&gt;        Review date: &lt;date&gt;      Decision: GO / NO-GO / GO WITH RISKS
+Decision maker: &lt;name&gt;
+Attendees: &lt;names&gt;
+Fails and fixes: &lt;item, owner, due&gt;
+Accepted risks: &lt;item, why accepted, watch signal&gt;
+Next step: &lt;final review date, or launch runbook start time&gt;</code></pre>
+<p>Share the write-up with everyone on the launch. Nothing scheduled is released until the decision maker has said go, and the agent does not unpause sends or flip flags itself.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/product-launch-skills --skill launch-readiness-review</code></pre><p>Or copy the <code>skills/launch-readiness-review</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#when-to-hold-it">When to hold it</a></li><li><a href="#who-should-be-there">Who should be there</a></li><li><a href="#criteria-are-written-first">Criteria are written first</a></li><li><a href="#the-checklist">The checklist</a></li><li><a href="#making-the-call">Making the call</a></li><li><a href="#write-up">Write-up</a></li></ul></div>
+<div class="box"><h2>More Product Launch Skills</h2><ul><li><a href="../directory-site-launch/">Launch on Product Directories and Launch Sites</a></li><li><a href="../first-week-feedback-triage/">Post-Launch Feedback Triage for the First Week</a></li><li><a href="../invite-wave-rollout/">Beta and Early Access Invite Rollout in Waves</a></li><li><a href="../launch-announcement-post/">Product Launch Announcement Blog Post</a></li><li><a href="../launch-day-incident-comms/">Launch Day Outage and Incident Communication</a></li><li><a href="../launch-day-runbook/">Launch Day Runbook and Hour-by-Hour Checklist</a></li><li><a href="../launch-email-to-customers/">Product Launch Email to Customers</a></li><li><a href="../launch-landing-page-copy/">Launch Landing Page Copy and Structure</a></li><li><a href="../launch-offer-terms/">Launch Discount, Founding Price and Lifetime Deal Terms</a></li><li><a href="../launch-plan-builder/">Product Launch Plan Template and Timeline</a></li><li><a href="../launch-positioning-brief/">Launch Positioning and Messaging Brief</a></li><li><a href="../launch-social-posts/">Launch Social Media Posts and Launch Week Schedule</a></li><li><a href="../launch-success-metrics/">Launch Success Metrics, KPIs and Tracking Plan</a></li><li><a href="../launch-tier-sizing/">Launch Tiers: How Big Should This Release Be</a></li><li><a href="../post-launch-review/">Post-Launch Review and Launch Retrospective</a></li><li><a href="../press-kit-and-pitch/">Press Kit, Press Release and Media Pitch for a Launch</a></li><li><a href="../release-notes-writer/">Release Notes and Changelog Writer</a></li><li><a href="../waitlist-email-sequence/">Waitlist Email Sequence Before Launch</a></li><li><a href="../waitlist-page-setup/">Waitlist Page and Pre-Launch Signup Setup</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

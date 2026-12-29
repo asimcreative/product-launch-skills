@@ -1,0 +1,22 @@
+{
+  "name": "product-launch-skills",
+  "version": "1.0.0",
+  "description": "A product launch, from the launch plan, waitlist and go/no-go checklist to launch day and the post-launch review. 20 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/product-launch-skills/",
+  "repository": "https://github.com/asimcreative/product-launch-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "product-launch",
+    "go-to-market",
+    "gtm"
+  ]
+}
